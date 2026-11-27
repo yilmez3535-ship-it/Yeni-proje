@@ -1,0 +1,31 @@
+{
+ "chosen": "https://yilmez3535-ship-it.github.io/Yeni-proje/",
+ "status": {
+  "pages": {
+   "url": "https://yilmez3535-ship-it.github.io/Yeni-proje/",
+   "files": {
+    "index.html": {
+     "http": 200,
+     "type": "text/html; charset=utf-8",
+     "same": true
+    },
+    "js/app.js": {
+     "http": 200,
+     "type": "application/javascript; charset=utf-8",
+     "same": true
+    },
+    "js/engine.js": {
+     "http": 200,
+     "type": "application/javascript; charset=utf-8",
+     "same": true
+    },
+    "js/net.js": {
+     "http": 200,
+     "type": "application/javascript; charset=utf-8",
+     "same": true
+    }
+   },
+   "ok": true
+  }
+ }
+}

@@ -1,0 +1,17 @@
+Ayşe REQFAIL https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800;900&display=swap net::ERR_FAILED
+Ayşe error Failed to load resource: net::ERR_FAILED
+Burak REQFAIL https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800;900&display=swap net::ERR_FAILED
+Burak error Failed to load resource: net::ERR_FAILED
+Can REQFAIL https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800;900&display=swap net::ERR_FAILED
+Can error Failed to load resource: net::ERR_FAILED
+Deniz REQFAIL https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800;900&display=swap net::ERR_FAILED
+Deniz error Failed to load resource: net::ERR_FAILED
+Ece REQFAIL https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800;900&display=swap net::ERR_FAILED
+Ece error Failed to load resource: net::ERR_FAILED
+TV REQFAIL https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800;900&display=swap net::ERR_FAILED
+TV error Failed to load resource: net::ERR_FAILED
+TV warning The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu
+Can REQFAIL https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800;900&display=swap net::ERR_FAILED
+Can error Failed to load resource: net::ERR_FAILED
+TV2 REQFAIL https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800;900&display=swap net::ERR_FAILED
+TV2 error Failed to load resource: net::ERR_FAILED

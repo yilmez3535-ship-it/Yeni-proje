@@ -1,0 +1,107 @@
+   1.2s PASS · Oda kuruldu ve kod üretildi · L9L34
+   6.5s PASS · 5 oyuncu QR bağlantısıyla, üyeliksiz katıldı
+   7.0s PASS · Başlat düğmesi herkes hazır olmadan pasif
+   8.0s PASS · Moderatör ayarları tüm cihazlara yayıldı
+  14.3s PASS · Oyun motoru TV ekranına devredildi
+  15.3s PASS · Oyun başlatıldı
+  15.3s → section-intro acilis
+  20.7s → cogunluk-vote 
+  22.2s PASS · Moderatör "Bu turu geç" çalıştı
+  25.9s → cogunluk-reveal 
+  27.9s → simsek-vote 
+  31.3s → simsek-reveal 
+  33.1s → itiraf-answer 
+  35.6s → itiraf-guess 
+  35.6s PASS · Tahmin aşamasında cevaplar anonim (yazar bilgisi yok) · {"res":null,"items":[{"i":0,"text":"itiraf cevabı Deniz r7 #845864"},{"i":1,"text":"itiraf cevabı Ayşe r7 #68631"},{"i":2,"text":"itiraf cevabı Can r7 #915572"},{"i":3,"text":"itiraf cevabı Burak r7 #
+  38.8s → itiraf-reveal 
+  42.5s → itiraf-discuss 
+  42.8s → section-intro mahkeme
+  46.1s → mahkeme-vote 
+  46.1s PASS · İnternet kesintisi sonrası otomatik yeniden bağlandı
+  47.6s → mahkeme-accused 
+  49.7s → mahkeme-defense 
+  54.2s → mahkeme-jury 
+  55.7s → mahkeme-verdict 
+  56.1s → section-intro ortalik
+  58.0s → ortalik-vote 
+  62.8s PASS · Sayfa yenilenince aynı kimlikle kaldığı yerden devam etti · e85gca4xar / e85gca4xar
+  65.9s → ortalik-reveal 
+  69.3s → ortalik-discuss 
+  69.8s → simsek-vote 
+  72.9s → simsek-reveal 
+  73.2s → section-intro tanir
+  74.8s → tanir-answer 
+  76.1s PASS · Duraklat tüm telefonlarda göründü
+  78.0s PASS · Devam et çalıştı
+  78.0s TV kapatıldı; yönetici devri bekleniyor
+  92.2s PASS · TV kapanınca oyun motorunu moderatör telefonu devraldı · yeni yönetici: Ayşe
+  92.2s PASS · Devirden sonra oyun durumu ilerlemeye devam etti
+ 112.2s → tanir-reveal 
+ 112.7s → tanir-answer 
+ 113.1s → tanir-reveal 
+ 114.3s → tanir-discuss 
+ 114.8s → simsek-vote 
+ 115.6s → simsek-reveal 
+ 116.1s → tanir-answer 
+ 120.0s → tanir-reveal 
+ 121.5s → hikaye-node giris
+ 124.2s PASS · TV yeniden açılınca kaldığı yerden bağlandı ve yönetimi geri aldı
+ 127.4s → hikaye-chosen hol
+ 127.9s → hikaye-node ustkat
+ 129.7s → hikaye-chosen ustkat
+ 131.3s → hikaye-puzzle kapilar
+ 135.0s → hikaye-solved kapilar
+ 136.9s → hikaye-node kiler
+ 137.6s → hikaye-chosen kiler
+ 139.6s → hikaye-puzzle bodrum
+ 140.9s → hikaye-solved bodrum
+ 142.6s → hikaye-node kasa
+ 143.3s → hikaye-chosen kasa
+ 145.7s → hikaye-ending son_kaset
+ 146.1s → section-intro son_kaset
+ 148.0s → icimde-answer son_kaset
+ 154.9s → icimde-reveal son_kaset
+ 154.9s PASS · Oyuncu anonim cevabını gönüllü sahiplendi (herkes gördü) · Can
+ 155.7s → section-intro son_kaset
+ 157.9s → mesaj-write son_kaset
+ 162.0s → mesaj-done son_kaset
+ 163.4s → section-intro son_kaset
+ 166.4s → odul-awards son_kaset
+ 167.5s PASS · Oyun finale (Gecenin Ödülleri) ulaştı · 168 sn
+ 167.5s PASS · Gizlilik kontrolleri · 95 kontrol, 0 sızıntı
+ 167.5s Görülen aşamalar: cogunluk-reveal, cogunluk-vote, hikaye-chosen, hikaye-ending, hikaye-node, hikaye-puzzle, hikaye-solved, icimde-answer, icimde-reveal, itiraf-answer, itiraf-discuss, itiraf-guess, itiraf-reveal, mahkeme-accused, mahkeme-defense, mahkeme-jury, mahkeme-verdict, mahkeme-vote, mesaj-done, mesaj-write, odul-awards, ortalik-discuss, ortalik-reveal, ortalik-vote, section-intro, simsek-reveal, simsek-vote, tanir-answer, tanir-discuss, tanir-reveal
+ 167.5s PASS · Aşama oynandı: cogunluk-vote
+ 167.5s PASS · Aşama oynandı: cogunluk-reveal
+ 167.5s PASS · Aşama oynandı: itiraf-answer
+ 167.5s PASS · Aşama oynandı: itiraf-guess
+ 167.5s PASS · Aşama oynandı: itiraf-reveal
+ 167.5s PASS · Aşama oynandı: mahkeme-vote
+ 167.5s PASS · Aşama oynandı: mahkeme-accused
+ 167.5s PASS · Aşama oynandı: mahkeme-defense
+ 167.5s PASS · Aşama oynandı: mahkeme-jury
+ 167.5s PASS · Aşama oynandı: mahkeme-verdict
+ 167.5s PASS · Aşama oynandı: ortalik-vote
+ 167.5s PASS · Aşama oynandı: ortalik-reveal
+ 167.5s PASS · Aşama oynandı: tanir-answer
+ 167.5s PASS · Aşama oynandı: tanir-reveal
+ 167.5s PASS · Aşama oynandı: hikaye-node
+ 167.5s PASS · Aşama oynandı: hikaye-chosen
+ 167.5s PASS · Aşama oynandı: hikaye-ending
+ 167.5s PASS · Aşama oynandı: icimde-answer
+ 167.5s PASS · Aşama oynandı: icimde-reveal
+ 167.5s PASS · Aşama oynandı: mesaj-write
+ 167.5s PASS · Aşama oynandı: mesaj-done
+ 167.5s PASS · Aşama oynandı: odul-awards
+ 170.1s PASS · Tüm telefonlar aynı puan tablosunu görüyor · {"Ayşe":1065,"Deniz":630,"Ece":860,"Can":1230,"Burak":890}
+ 170.1s PASS · Her oyuncuya farklı, olumlu bir ödül · Hikâyenin Yıldızı | Grubun Pusulası | Tezahürat Şefi | Gecenin Sürprizi | Açık Kitap
+ 170.1s PASS · Her telefonda kişisel ödül kartı görünüyor
+ 170.1s PASS · Sıralama puanlarla tutarlı
+ 170.1s PASS · Özel mesajlar yalnızca alıcısına ulaştı · 5/5 teslim
+ 170.1s PASS · Ödül ekranında yatay taşma yok · {"W":390,"sw":390,"out":[]}
+ 170.8s PASS · Hatıra kartı indirildi · 1046 KB
+ 171.0s PASS · Grup hatıra kartı indirildi
+ 172.5s PASS · Oda kapatıldı; herkes kapanış ekranında
+ 191.9s PASS · Kapatılan oda sunucuda bulunamıyor (veriler silindi)
+ 191.9s PASS · Telefondaki oda verileri silindi
+ 191.9s PASS · Hiçbir sayfada JavaScript hatası yok
+ 191.9s SONUÇ: 52/52 başarılı

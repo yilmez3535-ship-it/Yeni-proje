@@ -1,0 +1,265 @@
+{
+ "results": [
+  {
+   "name": "Oda kuruldu ve kod üretildi",
+   "ok": true,
+   "detail": "L9L34"
+  },
+  {
+   "name": "5 oyuncu QR bağlantısıyla, üyeliksiz katıldı",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Başlat düğmesi herkes hazır olmadan pasif",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Moderatör ayarları tüm cihazlara yayıldı",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Oyun motoru TV ekranına devredildi",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Oyun başlatıldı",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Moderatör \"Bu turu geç\" çalıştı",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Tahmin aşamasında cevaplar anonim (yazar bilgisi yok)",
+   "ok": true,
+   "detail": "{\"res\":null,\"items\":[{\"i\":0,\"text\":\"itiraf cevabı Deniz r7 #845864\"},{\"i\":1,\"text\":\"itiraf cevabı Ayşe r7 #68631\"},{\"i\":2,\"text\":\"itiraf cevabı Can r7 #915572\"},{\"i\":3,\"text\":\"itiraf cevabı Burak r7 #"
+  },
+  {
+   "name": "İnternet kesintisi sonrası otomatik yeniden bağlandı",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Sayfa yenilenince aynı kimlikle kaldığı yerden devam etti",
+   "ok": true,
+   "detail": "e85gca4xar / e85gca4xar"
+  },
+  {
+   "name": "Duraklat tüm telefonlarda göründü",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Devam et çalıştı",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "TV kapanınca oyun motorunu moderatör telefonu devraldı",
+   "ok": true,
+   "detail": "yeni yönetici: Ayşe"
+  },
+  {
+   "name": "Devirden sonra oyun durumu ilerlemeye devam etti",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "TV yeniden açılınca kaldığı yerden bağlandı ve yönetimi geri aldı",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Oyuncu anonim cevabını gönüllü sahiplendi (herkes gördü)",
+   "ok": true,
+   "detail": "Can"
+  },
+  {
+   "name": "Oyun finale (Gecenin Ödülleri) ulaştı",
+   "ok": true,
+   "detail": "168 sn"
+  },
+  {
+   "name": "Gizlilik kontrolleri",
+   "ok": true,
+   "detail": "95 kontrol, 0 sızıntı"
+  },
+  {
+   "name": "Aşama oynandı: cogunluk-vote",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: cogunluk-reveal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: itiraf-answer",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: itiraf-guess",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: itiraf-reveal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: mahkeme-vote",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: mahkeme-accused",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: mahkeme-defense",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: mahkeme-jury",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: mahkeme-verdict",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: ortalik-vote",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: ortalik-reveal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: tanir-answer",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: tanir-reveal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: hikaye-node",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: hikaye-chosen",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: hikaye-ending",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: icimde-answer",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: icimde-reveal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: mesaj-write",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: mesaj-done",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Aşama oynandı: odul-awards",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Tüm telefonlar aynı puan tablosunu görüyor",
+   "ok": true,
+   "detail": "{\"Ayşe\":1065,\"Deniz\":630,\"Ece\":860,\"Can\":1230,\"Burak\":890}"
+  },
+  {
+   "name": "Her oyuncuya farklı, olumlu bir ödül",
+   "ok": true,
+   "detail": "Hikâyenin Yıldızı | Grubun Pusulası | Tezahürat Şefi | Gecenin Sürprizi | Açık Kitap"
+  },
+  {
+   "name": "Her telefonda kişisel ödül kartı görünüyor",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Sıralama puanlarla tutarlı",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Özel mesajlar yalnızca alıcısına ulaştı",
+   "ok": true,
+   "detail": "5/5 teslim"
+  },
+  {
+   "name": "Ödül ekranında yatay taşma yok",
+   "ok": true,
+   "detail": "{\"W\":390,\"sw\":390,\"out\":[]}"
+  },
+  {
+   "name": "Hatıra kartı indirildi",
+   "ok": true,
+   "detail": "1046 KB"
+  },
+  {
+   "name": "Grup hatıra kartı indirildi",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Oda kapatıldı; herkes kapanış ekranında",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Kapatılan oda sunucuda bulunamıyor (veriler silindi)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Telefondaki oda verileri silindi",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Hiçbir sayfada JavaScript hatası yok",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "errors": []
+}
