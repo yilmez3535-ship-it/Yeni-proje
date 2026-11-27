@@ -4,7 +4,8 @@ const { chromium } = require(process.env.PW || '/opt/npm-tools/node_modules/play
 const fs = require('fs');
 const LIVE = process.env.LIVE_URL || '';
 const BASE = LIVE || 'http://localhost:8787/index.html';
-const Q = LIVE ? 'fast=1&nosw=1' : 'broker=ws://localhost:8787/mqtt&fast=1&nosw=1';
+const SPEED = process.env.NORMAL ? '' : 'fast=1&';
+const Q = LIVE ? SPEED + 'nosw=1' : 'broker=ws://localhost:8787/mqtt&' + SPEED + 'nosw=1';
 const NAMES = ['Ayşe', 'Burak', 'Can', 'Deniz', 'Ece'];
 const SHOTS = process.env.SHOTS || '/tmp/shots';
 fs.mkdirSync(SHOTS, { recursive: true });
@@ -147,7 +148,7 @@ const rnd = (a) => a[Math.floor(Math.random() * a.length)];
   }
 
   let done = false; let it = 0; let lastKey = '';
-  const deadline = Date.now() + 12 * 60 * 1000;
+  const deadline = Date.now() + (process.env.NORMAL ? 25 : 12) * 60 * 1000;
   while (!done && Date.now() < deadline) {
     it++;
     const sts = await Promise.all(P.map((x, i) => step(x, i)));
