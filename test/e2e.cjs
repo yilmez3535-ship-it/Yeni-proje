@@ -21,7 +21,13 @@ const rnd = (a) => a[Math.floor(Math.random() * a.length)];
   const errors = [];
   const mk = async (o) => { const c = await browser.newContext(o); await c.route(/fonts\.(googleapis|gstatic)\.com/, (r) => r.abort()); return c; };
   const phone = { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, acceptDownloads: true, deviceScaleFactor: 2 };
-  const watch = (p, n) => { p.on('pageerror', (e) => errors.push(n + ': ' + e.message)); p.on('console', (m) => { if (m.type() === 'error' && !/ERR_FAILED|net::/.test(m.text())) errors.push(n + ' console: ' + m.text()); }); };
+  const consoleLog = [];
+  global.__dump = async () => { try { fs.writeFileSync(SHOTS + '/konsol.log', consoleLog.join('\n')); } catch {} };
+  const watch = (p, n) => {
+    p.on('pageerror', (e) => { errors.push(n + ': ' + e.message); consoleLog.push(n + ' PAGEERROR ' + e.message); });
+    p.on('console', (m) => { consoleLog.push(n + ' ' + m.type() + ' ' + m.text()); if (m.type() === 'error' && !/ERR_FAILED|net::/.test(m.text())) errors.push(n + ' console: ' + m.text()); });
+    p.on('requestfailed', (r) => consoleLog.push(n + ' REQFAIL ' + r.url() + ' ' + (r.failure() || {}).errorText));
+  };
   const P = [];
   // ---- giriş ve oda kurma ----
   const c0 = await mk(phone); const p0 = await c0.newPage(); watch(p0, NAMES[0]);
@@ -302,6 +308,7 @@ const rnd = (a) => a[Math.floor(Math.random() * a.length)];
   const failed = results.filter((r) => !r.ok);
   log('SONUÇ: ' + (results.length - failed.length) + '/' + results.length + ' başarılı');
   fs.writeFileSync(SHOTS + '/results.json', JSON.stringify({ results, errors }, null, 1));
+  await global.__dump();
   await browser.close();
   process.exit(failed.length ? 1 : 0);
-})().catch((e) => { console.error('TEST HATASI', e); process.exit(2); });
+})().catch(async (e) => { console.error('TEST HATASI', e); if (global.__dump) await global.__dump(); console.error(fs.existsSync(SHOTS + '/konsol.log') ? fs.readFileSync(SHOTS + '/konsol.log', 'utf8').slice(-4000) : ''); process.exit(2); });

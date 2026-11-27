@@ -614,7 +614,7 @@ export class Engine {
       this.enter('reveal');
     } else if (r.phase === 'reveal') {
       const res = r.result || {};
-      if (res.real !== null && res.real !== undefined && (res.correct.length === 0 || Math.random() < 0.35))
+      if (S.settings.tartisma > 0 && res.real !== null && res.real !== undefined && (res.correct.length === 0 || Math.random() < 0.35))
         this.discuss(this.name(r.f) + ', neden “' + r.q.o[res.real] + '”? Hikâyesini 30 saniyede anlat!', 30000);
       else this.nextRound();
     } else this.nextRound();

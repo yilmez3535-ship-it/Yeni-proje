@@ -24,7 +24,10 @@ jobs:
       - name: Canlı adresi bekle
         run: node test/wait-live.cjs
       - name: 5 telefon + TV ile canlı oyun testi
-        run: SHOTS=sonuc node test/e2e.cjs 2>&1 | tee sonuc/e2e.log
+        shell: bash
+        run: |
+          set -o pipefail
+          SHOTS=sonuc node test/e2e.cjs 2>&1 | tee sonuc/e2e.log
         env:
           PW: playwright
       - name: Sonuçları yayınla
