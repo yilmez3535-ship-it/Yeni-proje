@@ -1,0 +1,39 @@
+name: Canlı test (5 oyuncu + TV, gerçek sunucu)
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: canli-test
+  cancel-in-progress: true
+jobs:
+  canli:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Playwright kur
+        run: |
+          npm i --no-save playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: Canlı adresi bekle
+        run: node test/wait-live.cjs
+      - name: 5 telefon + TV ile canlı oyun testi
+        run: SHOTS=sonuc node test/e2e.cjs 2>&1 | tee sonuc/e2e.log
+        env:
+          PW: playwright
+      - name: Sonuçları yayınla
+        if: always()
+        run: |
+          mkdir -p /tmp/out && cp -r sonuc/* /tmp/out/ 2>/dev/null || true
+          cd /tmp/out
+          ls
+          git init -q && git checkout -q -b canli-test-sonuclari
+          git config user.name "canli-test" && git config user.email "actions@github.com"
+          git add -A && git commit -qm "Canlı test sonuçları ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" canli-test-sonuclari
